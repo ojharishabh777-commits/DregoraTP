@@ -33,3 +33,4 @@ within the same dimension only.
 - [ ] /tpcancel notifies the receiver
 - [ ] Disconnecting cancels requests and notifies the other player
 - [ ] Different dimensions: teleport refused with a message
+"# DregoraTP" 
