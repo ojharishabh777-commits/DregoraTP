@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "dregoratp",
+    "name": "DregoraTP",
+    "description": "Lightweight server-side teleport request and permission management for Minecraft Forge 1.12.2.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Litchiu"],
+    "screenshots": [],
+    "dependencies": []
+  }
+]
